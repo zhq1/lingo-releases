@@ -1,9 +1,9 @@
 {
-  "version": "1.7.2",
-  "versionCode": 20,
-  "notes": "v1.7.2：识别加 3/2/1 倒计时与说完自动停止（静音 700ms）、智能降噪；播放按钮放大；键盘弹出按钮上移；应用内检查并安装更新",
-  "apkUrl": "https://github.com/zhq1/lingo-releases/releases/download/v1.7.2/Lingo-CN.apk",
+  "version": "1.7.3",
+  "versionCode": 21,
+  "notes": "v1.7.3：修正不可数名词例句与中文翻译；重建 368 处跨词类干扰项；版本更新合并为单一入口（内网优先、公网兜底）；新增局域网自动搜索；识别调优（贪心解码、关闭上下文、6 线程）",
+  "apkUrl": "https://github.com/zhq1/lingo-releases/releases/download/v1.7.3/Lingo-CN.apk",
   "apkFile": "Lingo-CN.apk",
-  "size": 193759884,
-  "sha256": "93ec0300d36e35a3794fae07f243424ed9fca372fed21fd35632eff97f8f99b9"
+  "size": 193840704,
+  "sha256": "b25ef398162cf819e7569c5fd36d72b3ef771a13052c39d19a8f03e6eef60571"
 }
